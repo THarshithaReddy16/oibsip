@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Temperature Converter</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f2f2f2;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    width:300px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    text-align:center;
+}
+
+input,select{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    border:none;
+    border-bottom:2px solid #ccc;
+    font-size:16px;
+}
+
+button{
+    width:100%;
+    margin-top:20px;
+    padding:12px;
+    border:none;
+    background:#1976d2;
+    color:white;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#125ca1;
+}
+
+.result{
+    margin-top:20px;
+    font-size:20px;
+    text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Temperature Converter</h2>
+
+<label>Degrees</label>
+<input type="text" id="tempInput" placeholder="Enter temperature">
+
+<label>Type</label>
+<select id="tempType">
+<option value="c">Celsius</option>
+<option value="f">Fahrenheit</option>
+<option value="k">Kelvin</option>
+</select>
+
+<button onclick="convertTemp()">Convert</button>
+
+<div class="result" id="result"></div>
+
+</div>
+
+<script>
+
+function convertTemp(){
+
+let temp = document.getElementById("tempInput").value;
+let type = document.getElementById("tempType").value;
+let resultBox = document.getElementById("result");
+
+if(temp === "" || isNaN(temp)){
+resultBox.innerHTML = "Please enter a valid number";
+return;
+}
+
+temp = parseFloat(temp);
+let result = "";
+
+if(type === "c"){
+let f = (temp * 9/5) + 32;
+let k = temp + 273.15;
+result = `${f.toFixed(2)} °F | ${k.toFixed(2)} K`;
+}
+
+else if(type === "f"){
+let c = (temp - 32) * 5/9;
+let k = c + 273.15;
+result = `${c.toFixed(2)} °C | ${k.toFixed(2)} K`;
+}
+
+else if(type === "k"){
+let c = temp - 273.15;
+let f = (c * 9/5) + 32;
+result = `${c.toFixed(2)} °C | ${f.toFixed(2)} °F`;
+}
+
+resultBox.innerHTML = result;
+
+}
+
+</script>
+
+</body>
+</html>

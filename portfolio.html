@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Thalla Harshitha Portfolio</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#1e2235;
+color:white;
+animation:fadeIn 1.5s;
+}
+
+@keyframes fadeIn{
+from{opacity:0}
+to{opacity:1}
+}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:60px 80px;
+animation:slideUp 1.5s ease;
+}
+
+@keyframes slideUp{
+from{transform:translateY(60px);opacity:0}
+to{transform:translateY(0);opacity:1}
+}
+
+.profile{
+width:320px;
+height:400px;
+object-fit:cover;
+border-radius:12px;
+box-shadow:0px 8px 20px rgba(0,0,0,0.4);
+animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0px)}
+50%{transform:translateY(-10px)}
+100%{transform:translateY(0px)}
+}
+
+.skills{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+padding:80px;
+}
+
+.card{
+background:#2d324a;
+padding:35px;
+width:200px;
+text-align:center;
+border-radius:8px;
+transition:transform 0.3s,background 0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+background:#f4b23a;
+color:black;
+}
+
+button{
+padding:12px 25px;
+background:#f4b23a;
+border:none;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<div style="display:flex;justify-content:space-between;align-items:center;padding:25px 80px;">
+
+<h2 style="color:#f4b23a;">Harshitha</h2>
+
+<div>
+<span style="margin:20px;">About</span>
+<span style="margin:20px;">Skills</span>
+<span style="margin:20px;">Internships</span>
+<span style="margin:20px;">Contact</span>
+</div>
+
+</div>
+
+
+<!-- HERO SECTION -->
+
+<div class="hero">
+
+<div style="max-width:500px;">
+
+<h1 style="font-size:55px;margin:0;">
+Thalla<br>Harshitha
+</h1>
+
+<p style="margin-top:20px;color:#cfcfcf;font-size:18px;">
+MCA Student | Aspiring Software Developer
+</p>
+
+<p style="color:#a5a5a5;">
+Passionate about programming and learning new technologies.
+Interested in Python, Java, and Web Development.
+</p>
+
+<button>Download Resume</button>
+
+</div>
+
+<img src="portimage.jpeg" class="profile">
+
+</div>
+
+
+<!-- ABOUT -->
+
+<div style="display:flex;justify-content:space-between;padding:70px 80px;background:#24293f;">
+
+<div style="width:45%;">
+<h2>About Me</h2>
+
+<p style="color:#bdbdbd;">
+I am currently pursuing MCA at Annamacharya University. 
+I enjoy learning new technologies and building web applications.
+</p>
+
+<p style="color:#f4b23a;">Email: thallaharshitha22@gmail.com</p>
+<p style="color:#f4b23a;">Phone: 9347497075</p>
+
+</div>
+
+
+<div style="width:45%;">
+
+<h2>Education</h2>
+
+<p>🎓 MCA – Annamacharya University</p>
+<p>🎓 BSc – Sri Ramakrishna Degree College (CGPA: 9.4)</p>
+<p>🎓 Intermediate – Sri Sri Venkateswara Junior College (97%)</p>
+<p>🎓 SSC – 10 GPA</p>
+
+</div>
+
+</div>
+
+
+<!-- SKILLS -->
+
+<h2 style="text-align:center;margin-top:60px;">My Skills</h2>
+
+<div class="skills">
+
+<div class="card">
+<h3>C Programming</h3>
+</div>
+
+<div class="card">
+<h3>Java</h3>
+</div>
+
+<div class="card">
+<h3>Python</h3>
+</div>
+
+<div class="card">
+<h3>HTML</h3>
+</div>
+
+</div>
+
+
+<!-- INTERNSHIPS -->
+
+<div style="padding:80px;background:#24293f;">
+
+<h2 style="text-align:center;margin-bottom:50px;">Internship Experience</h2>
+
+<div style="max-width:900px;margin:auto;">
+
+<div style="margin-bottom:30px;">
+<h3 style="color:#f4b23a;">Process Analyst Intern</h3>
+<p>Syncreon Consulting Limited</p>
+<p style="color:#bdbdbd;">Nov 2023 – Apr 2024</p>
+</div>
+
+<div style="margin-bottom:30px;">
+<h3 style="color:#f4b23a;">Software Developer Intern</h3>
+<p>Real Time Software Institute</p>
+</div>
+
+<div>
+<h3 style="color:#f4b23a;">Intern</h3>
+<p>IIDT Tirupati – 6 Month Internship</p>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- CONTACT -->
+
+<div style="padding:70px;text-align:center;">
+
+<h2>Contact Me</h2>
+
+<p>Email: thallaharshitha22@gmail.com</p>
+<p>Phone: 9347497075</p>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<div style="text-align:center;padding:20px;background:#111;color:#999;">
+© 2026 Thalla Harshitha Portfolio
+</div>
+
+</body>
+</html>
